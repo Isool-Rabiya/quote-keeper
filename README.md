@@ -2,11 +2,9 @@
 
 A quote of the day and new quotes from an outside API, with a built-in list when the service is down, and a searchable list of saved quotes you can copy.
 
-**Live app:** PASTE YOUR RENDER LINK HERE
+**Live app:** https://quote-keeper-owkg.onrender.com
 
 **Built for:** Workora Full Stack Development, Task 4 (Quote Generator with History)
-
-![Screenshot of the app](screenshot.png)
 
 ## What it does
 
@@ -36,9 +34,11 @@ Every error comes back as JSON: `{ "error": "what went wrong" }`.
 
 ## How I checked it
 
-- `npm run check` runs check-api.mjs against the running server (add a URL to test the live app).
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+- I tested the New Quote, Save, Copy, Search and Remove buttons manually in the browser.
+- I checked that duplicate quotes cannot be saved and that the quote of the day stays the same after refreshing the page.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+
+I learned how to connect a Node.js and Express backend with an external API and handle errors using a timeout and a built-in fallback. Implementing quote saving, duplicate checking and searching helped me understand API development better. I also learned how to test and deploy a full-stack application using GitHub and Render.
+
